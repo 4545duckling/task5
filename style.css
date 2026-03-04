@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 15px;
+    margin: 30px;
+    text-align: left;
+    font-family: 'Overpass', sans-serif;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p {
+    color: hsl(217, 12%, 63%);
+}
+
+button {
+    display: inline-block;
+    border-radius: 100%;
+    background-color: hsl(213, 19%, 18%);
+    color: hsl(217, 12%, 63%);
+    font-size: 20px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+}
+
+.subbut {
+    border-radius: 50px;
+    background: hsl(25, 97%, 53%);
+    padding: 10px;
+    width: 25vw;
+    color: black;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.subbut:hover {
+    background: hsl(25, 97%, 53%);
+    transform: scale(1.05);
+}
+
+main {
+    padding: 20px;
+    width: 25vw;
+    border: 0px solid white;
+    border-radius: 20px;
+    background-color: hsl(216, 12%, 8%);
+}
+
+img {
+    margin: auto;
+}
+
+figure {
+    padding: 15px;
+    width: 1vw;
+    height: 2vh;
+    border: 0px solid white;
+    border-radius: 30px;
+    background-color: hsl(213, 19%, 18%);
+}
+
+/* Selected rating button style */
+button.selected {
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+}
